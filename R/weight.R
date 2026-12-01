@@ -106,7 +106,7 @@ setMethod("weightVariables", "VariableCatalog", function(x) {
     if (any(grepl("/vars/", as.character(ord@graph)))) {
         names(x@index) <- vapply(x@index, function(var) {
             paste0(crunch:::datasetReference(x), "vars/", var$alias, "/")
-        }, charcter(1), USE.NAMES = FALSE)
+        }, character(1), USE.NAMES = FALSE)
     }
     ## Subset weight variable catalog with it
     vars <- x[ord]
