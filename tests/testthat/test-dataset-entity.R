@@ -690,7 +690,7 @@ if (tolower(Sys.info()[["sysname"]]) != "windows") {
                     # ID based URL
                     identical(weight_url, self(ds$name)) ||
                         # OR alias based URL
-                        identical(weight_url, paste0(self(ds), "vars/name"))
+                        identical(weight_url, paste0(self(ds), "vars/name/"))
                 )
                 ## Can also remove the setting
                 settings(ds)$weight <- NULL

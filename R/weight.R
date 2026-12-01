@@ -101,6 +101,13 @@ setMethod(
 setMethod("weightVariables", "VariableCatalog", function(x) {
     ## Get weight variable order
     ord <- VariableOrder(crGET(shojiURL(x, "orders", "weights")))
+    ## The order may use alias based URLs even if variables catalog does not
+    ## If so, replace index entries with alias based URLs so we can sort
+    if (any(grepl("/vars/", as.character(ord@graph)))) {
+        names(x@index) <- vapply(x@index, function(var) {
+            paste0(crunch:::datasetReference(x), "vars/", var$alias, "/")
+        }, charcter(1), USE.NAMES = FALSE)
+    }
     ## Subset weight variable catalog with it
     vars <- x[ord]
     ## Return the names/aliases
