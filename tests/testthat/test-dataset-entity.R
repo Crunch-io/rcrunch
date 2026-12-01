@@ -685,10 +685,13 @@ if (tolower(Sys.info()[["sysname"]]) != "windows") {
                         identical(settings(ds)$weight_alias, "name")
                 )
                 ## And it should now be in the weight variables order too
-                expect_identical(urls(ShojiOrder(crGET(shojiURL(
-                    variables(ds),
-                    "orders", "weights"
-                )))), self(ds$name))
+                weight_url <- urls(ShojiOrder(crGET(shojiURL(variables(ds), "orders", "weights"))))
+                expect_true(
+                    # ID based URL
+                    identical(weight_url, self(ds$name)) ||
+                        # OR alias based URL
+                        identical(weight_url, paste0(self(ds), "vars/name"))
+                )
                 ## Can also remove the setting
                 settings(ds)$weight <- NULL
                 expect_null(settings(ds)$weight)
