@@ -105,7 +105,7 @@ setMethod("weightVariables", "VariableCatalog", function(x) {
     ## If so, replace index entries with alias based URLs so we can sort
     if (any(grepl("/vars/", as.character(ord@graph)))) {
         names(x@index) <- vapply(x@index, function(var) {
-            paste0(crunch:::datasetReference(x), "vars/", var$alias, "/")
+            paste0(datasetReference(x), "vars/", var$alias, "/")
         }, character(1), USE.NAMES = FALSE)
     }
     ## Subset weight variable catalog with it
@@ -160,6 +160,13 @@ modifyWeightVariables <- function(x, vars, type = "append") {
     varcat <- allVariables(x)
     new <- old <- crGET(shojiURL(varcat, "orders", "weights"))
 
+    ## Transitioning to using alias based URLs for order
+    if (any(grepl("/vars/", as.character(old@graph)))) {
+        get_var_url <- function(x) paste0(datasetReference(old), "vars/", alias(x), "/")
+    } else {
+        get_var_url <- self
+    }
+
     ## Values can be NULL in order to clear the weight variables, a
     ## character vector to indicate the aliases which should be set as weight variables,
     ## a single variable to add to the list of weight variables or a list of the
@@ -201,11 +208,11 @@ modifyWeightVariables <- function(x, vars, type = "append") {
             halt(serialPaste(var_names[!all_var]), err_text)
         }
         if (type == "append") {
-            new$graph <- unique(c(old$graph, lapply(vars, self)))
+            new$graph <- unique(c(old$graph, lapply(vars, get_var_url)))
         } else if (type == "remove") {
-            new$graph <- setdiff(old$graph, lapply(vars, self))
+            new$graph <- setdiff(old$graph, lapply(vars, get_var_url))
         } else if (type == "replace") {
-            new$graph <- lapply(vars, self)
+            new$graph <- lapply(vars, get_var_url)
         }
     }
     if (!identical(old, new)) {
