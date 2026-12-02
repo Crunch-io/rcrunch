@@ -1,0 +1,20 @@
+{
+    "element": "shoji:catalog",
+    "self": "/api/datasets/bbe3eb/folders/hidden/",
+    "catalogs": {
+        "parents": "/api/datasets/bbe3eb/folders/hidden/parents/",
+        "variables": "/api/datasets/bbe3eb/folders/hidden/variables/"
+    },
+    "index": {
+
+    },
+    "body": {
+        "name": "Hidden",
+        "path": "|"
+    },
+    "graph": [
+
+    ],
+    "size": 0,
+    "local_size": 0
+}

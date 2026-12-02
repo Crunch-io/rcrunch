@@ -1,0 +1,88 @@
+{
+    "element": "shoji:entity",
+    "self": "/api/projects/b93ec9/",
+    "catalogs": {
+        "datasets": "/api/projects/b93ec9/datasets/",
+        "members": "/api/projects/b93ec9/members/",
+        "users": "/api/projects/b93ec9/users/",
+        "teams": "/api/projects/b93ec9/teams/",
+        "documents": "/api/projects/b93ec9/documents/",
+        "project": "/api/projects/264e6b/"
+    },
+    "views": {
+        "templates": "/api/projects/b93ec9/templates/",
+        "logo": "/api/projects/b93ec9/logo/",
+        "execute": "/api/projects/b93ec9/execute/",
+        "summary": "/api/projects/b93ec9/summary/"
+    },
+    "body": {
+        "name": "rcrunch vignette data",
+        "id": "b93ec9",
+        "description": "",
+        "account": "/api/accounts/00001/",
+        "permissions": {
+            "view": true,
+            "edit": true,
+            "moderator": true
+        },
+        "auth_role_names": [
+            "Admin",
+            "-",
+            "-"
+        ],
+        "modification_time": null,
+        "access_time": null,
+        "suspended": false,
+        "homepage": null,
+        "path": "examples|rcrunch vignette data",
+        "logo": {
+            "large": "",
+            "small": "",
+            "favicon": ""
+        },
+        "palette": {
+            "brand": {
+                "primary": "#0064a4",
+                "secondary": "#107e64",
+                "message": "#712480"
+            }
+        },
+        "profiles_branding": false,
+        "recurring_datasets": false,
+        "recurring_retention_days": null,
+        "templates": {
+            "powerpoint": "https://s.crunch.io/act_templates/account-crunch-dxtwsa-powerpoint.pptx"
+        },
+        "app_settings": {
+            "email_templates": {
+                "ADD_RECOGNIZED_USER_TO_PROJECT": {
+                    "body": "You have been granted {permission_type} access to the {folder_name} in the {organization_name} organization at <a style=\"font-size:16px; font-family:Arial, sans-serif; color:#626262; font-weight:normal; text-decoration:none;\" href=\"http://crunch.io/\">Crunch.io<\/a>.\n\nThis access was granted by {inviter_name}\n\nYou can access this folder at {folder_link}",
+                    "subject": "You have been given access to the {folder_name} folder in {organization_name}"
+                },
+                "ADD_UNRECOGNIZED_USER_TO_PROJECT": {
+                    "body": "You have been invited to access {organization_name}'s data on <a style=\"font-size:16px; font-family:Arial, sans-serif; color:#626262; font-weight:normal; text-decoration:none;\" href=\"http://crunch.io/\">Crunch.io<\/a> by {inviter_name}.\n\n<a style=\"font-size:16px; font-family:Arial, sans-serif; color:#626262; font-weight:normal; text-decoration:none;\" href=\"http://crunch.io/\">Crunch.io<\/a> is a collaborative platform for advanced analytics in the cloud - a friendly environment for data exploration, modeling, and interactive graphics.\n\nTo create a password and sign in, click the following link or cut and paste this link into your browser:\n\n{password_reset_link}\n\nFor more information about <a style=\"font-size:16px; font-family:Arial, sans-serif; color:#626262; font-weight:normal; text-decoration:none;\" href=\"http://crunch.io/\">Crunch.io<\/a>, go to <a style=\"font-size:16px; font-family:Arial, sans-serif; color:#626262; font-weight:normal; text-decoration:none;\" href=\"http://crunch.io/\">www.crunch.io<\/a>.",
+                    "subject": "You have been invited to join {organization_name} on Crunch.io."
+                }
+            },
+            "report_issue_url": "https://yougov.com",
+            "email_sender_name": "",
+            "profiles_mode": false,
+            "disable_ai_agent": false
+        },
+        "settings": {
+
+        },
+        "feature_flags": {
+
+        },
+        "inherited_settings": {
+            "restrict_sharing_artifacts": false
+        }
+    },
+    "index": {
+
+    },
+    "graph": [
+
+    ]
+}

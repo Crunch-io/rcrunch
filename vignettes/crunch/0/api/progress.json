@@ -8,17 +8,17 @@
         "progress": 100,
         "message": "complete",
         "result": {
-            "id": "import-batch:0e7d58$5c5d81e8-482c-4740-8918-badfa3a2b49a",
+            "id": "import-batch:bbe3eb$aa5c39c3-cbe7-4854-855f-4277f2735559",
             "response": {
-                "id": 173652430339,
-                "source_id": "839935",
+                "id": 179624793224,
+                "source_id": "a8eb44",
                 "target_columns": 23,
                 "target_rows": 0,
                 "status": "imported",
                 "source_columns": 23,
                 "source_rows": 1634,
-                "task_id": "import-batch:0e7d58$5c5d81e8-482c-4740-8918-badfa3a2b49a",
-                "dataset_id": "0e7d58"
+                "task_id": "import-batch:bbe3eb$aa5c39c3-cbe7-4854-855f-4277f2735559",
+                "dataset_id": "bbe3eb"
             },
             "type": "response"
         }

@@ -1,0 +1,31 @@
+{
+    "element": "shoji:catalog",
+    "self": "/api/datasets/bbe3eb/folders/hidden/",
+    "catalogs": {
+        "parents": "/api/datasets/bbe3eb/folders/hidden/parents/",
+        "variables": "/api/datasets/bbe3eb/folders/hidden/variables/"
+    },
+    "index": {
+        "../../vars/WantWorkLanguage/": {
+            "name": "WantWorkLanguage",
+            "description": "Which of the following languages have you done extensive development work in over the past year, and which do you want to work in over the next year?",
+            "notes": "",
+            "alias": "WantWorkLanguage",
+            "discarded": true,
+            "secure": false,
+            "hidden": true,
+            "derived": false,
+            "id": "000022",
+            "type": "text"
+        }
+    },
+    "body": {
+        "name": "Hidden",
+        "path": "|"
+    },
+    "graph": [
+        "../../vars/WantWorkLanguage/"
+    ],
+    "size": 1,
+    "local_size": 1
+}
