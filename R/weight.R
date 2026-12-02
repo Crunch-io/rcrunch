@@ -162,7 +162,7 @@ modifyWeightVariables <- function(x, vars, type = "append") {
 
     ## Transitioning to using alias based URLs for order
     if (any(grepl("/vars/", as.character(old$graph)))) {
-        get_var_url <- function(x) paste0(datasetReference(old), "vars/", alias(x), "/")
+        get_var_url <- function(x) paste0(datasetReference(old$self), "vars/", alias(x), "/")
     } else {
         get_var_url <- self
     }
