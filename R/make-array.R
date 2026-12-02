@@ -222,8 +222,7 @@ makeMRFromText <- function(var,
             var, x, delim,
             selected, not_selected, unanswered
         ))
-    # mongo errors if there are dots in the names
-    names(subvarderivs) <- gsub("\\.", "_", items)
+    subvarderivs <- unname(subvarderivs)
 
     # generate the ZCL to make an array from the subvariable derivations, and
     # then do selection magic to make an MR
