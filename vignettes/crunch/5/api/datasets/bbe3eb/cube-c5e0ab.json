@@ -1,0 +1,1117 @@
+{
+    "element": "shoji:view",
+    "self": "/api/datasets/bbe3eb/cube/?query=%7B%22dimensions%22%3A%5B%7B%22function%22%3A%22dimension%22%2C%22args%22%3A%5B%7B%22function%22%3A%22as_selected%22%2C%22args%22%3A%5B%7B%22variable%22%3A%22%2Fapi%2Fdatasets%2Fbbe3eb%2Fvariables%2Fa33490%2F%22%7D%5D%7D%2C%7B%22value%22%3A%22subvariables%22%7D%5D%7D%2C%7B%22function%22%3A%22as_selected%22%2C%22args%22%3A%5B%7B%22variable%22%3A%22%2Fapi%2Fdatasets%2Fbbe3eb%2Fvariables%2Fa33490%2F%22%7D%5D%7D%5D%2C%22measures%22%3A%7B%22count%22%3A%7B%22function%22%3A%22cube_count%22%2C%22args%22%3A%5B%5D%7D%7D%7D&filter=%7B%7D",
+    "value": {
+        "result": {
+            "n": 1634,
+            "counts": [
+                89,
+                1409,
+                136,
+                314,
+                1184,
+                136,
+                82,
+                1416,
+                136,
+                22,
+                1476,
+                136,
+                70,
+                1428,
+                136,
+                67,
+                1431,
+                136,
+                88,
+                1410,
+                136,
+                43,
+                1455,
+                136,
+                18,
+                1480,
+                136,
+                155,
+                1343,
+                136,
+                69,
+                1429,
+                136,
+                120,
+                1378,
+                136,
+                65,
+                1433,
+                136,
+                105,
+                1393,
+                136,
+                257,
+                1241,
+                136,
+                24,
+                1474,
+                136,
+                170,
+                1328,
+                136,
+                44,
+                1454,
+                136,
+                23,
+                1475,
+                136,
+                51,
+                1447,
+                136,
+                591,
+                907,
+                136,
+                44,
+                1454,
+                136,
+                289,
+                1209,
+                136,
+                150,
+                1348,
+                136,
+                418,
+                1080,
+                136,
+                65,
+                1433,
+                136,
+                149,
+                1349,
+                136,
+                915,
+                583,
+                136,
+                815,
+                683,
+                136,
+                143,
+                1355,
+                136,
+                594,
+                904,
+                136,
+                148,
+                1350,
+                136,
+                24,
+                1474,
+                136,
+                420,
+                1078,
+                136,
+                255,
+                1243,
+                136
+            ],
+            "dimensions": [
+                {
+                    "type": {
+                        "class": "enum",
+                        "elements": [
+                            {
+                                "id": 1,
+                                "value": {
+                                    "id": "000001",
+                                    "references": {
+                                        "name": "Assembly",
+                                        "alias": "WantWorkLanguage_Assembly"
+                                    },
+                                    "derived": false
+                                },
+                                "missing": false
+                            },
+                            {
+                                "id": 2,
+                                "value": {
+                                    "id": "000002",
+                                    "references": {
+                                        "name": "C#",
+                                        "alias": "WantWorkLanguage_C#"
+                                    },
+                                    "derived": false
+                                },
+                                "missing": false
+                            },
+                            {
+                                "id": 3,
+                                "value": {
+                                    "id": "000003",
+                                    "references": {
+                                        "name": "Clojure",
+                                        "alias": "WantWorkLanguage_Clojure"
+                                    },
+                                    "derived": false
+                                },
+                                "missing": false
+                            },
+                            {
+                                "id": 4,
+                                "value": {
+                                    "id": "000004",
+                                    "references": {
+                                        "name": "Dart",
+                                        "alias": "WantWorkLanguage_Dart"
+                                    },
+                                    "derived": false
+                                },
+                                "missing": false
+                            },
+                            {
+                                "id": 5,
+                                "value": {
+                                    "id": "000005",
+                                    "references": {
+                                        "name": "Elixir",
+                                        "alias": "WantWorkLanguage_Elixir"
+                                    },
+                                    "derived": false
+                                },
+                                "missing": false
+                            },
+                            {
+                                "id": 6,
+                                "value": {
+                                    "id": "000006",
+                                    "references": {
+                                        "name": "Erlang",
+                                        "alias": "WantWorkLanguage_Erlang"
+                                    },
+                                    "derived": false
+                                },
+                                "missing": false
+                            },
+                            {
+                                "id": 7,
+                                "value": {
+                                    "id": "000007",
+                                    "references": {
+                                        "name": "F#",
+                                        "alias": "WantWorkLanguage_F#"
+                                    },
+                                    "derived": false
+                                },
+                                "missing": false
+                            },
+                            {
+                                "id": 8,
+                                "value": {
+                                    "id": "000008",
+                                    "references": {
+                                        "name": "Groovy",
+                                        "alias": "WantWorkLanguage_Groovy"
+                                    },
+                                    "derived": false
+                                },
+                                "missing": false
+                            },
+                            {
+                                "id": 9,
+                                "value": {
+                                    "id": "000009",
+                                    "references": {
+                                        "name": "Hack",
+                                        "alias": "WantWorkLanguage_Hack"
+                                    },
+                                    "derived": false
+                                },
+                                "missing": false
+                            },
+                            {
+                                "id": 10,
+                                "value": {
+                                    "id": "000010",
+                                    "references": {
+                                        "name": "Julia",
+                                        "alias": "WantWorkLanguage_Julia"
+                                    },
+                                    "derived": false
+                                },
+                                "missing": false
+                            },
+                            {
+                                "id": 11,
+                                "value": {
+                                    "id": "000011",
+                                    "references": {
+                                        "name": "Lua",
+                                        "alias": "WantWorkLanguage_Lua"
+                                    },
+                                    "derived": false
+                                },
+                                "missing": false
+                            },
+                            {
+                                "id": 12,
+                                "value": {
+                                    "id": "000012",
+                                    "references": {
+                                        "name": "Matlab",
+                                        "alias": "WantWorkLanguage_Matlab"
+                                    },
+                                    "derived": false
+                                },
+                                "missing": false
+                            },
+                            {
+                                "id": 13,
+                                "value": {
+                                    "id": "000013",
+                                    "references": {
+                                        "name": "Objective-C",
+                                        "alias": "WantWorkLanguage_Objective-C"
+                                    },
+                                    "derived": false
+                                },
+                                "missing": false
+                            },
+                            {
+                                "id": 14,
+                                "value": {
+                                    "id": "000014",
+                                    "references": {
+                                        "name": "Rust",
+                                        "alias": "WantWorkLanguage_Rust"
+                                    },
+                                    "derived": false
+                                },
+                                "missing": false
+                            },
+                            {
+                                "id": 15,
+                                "value": {
+                                    "id": "000015",
+                                    "references": {
+                                        "name": "Scala",
+                                        "alias": "WantWorkLanguage_Scala"
+                                    },
+                                    "derived": false
+                                },
+                                "missing": false
+                            },
+                            {
+                                "id": 16,
+                                "value": {
+                                    "id": "000016",
+                                    "references": {
+                                        "name": "Smalltalk",
+                                        "alias": "WantWorkLanguage_Smalltalk"
+                                    },
+                                    "derived": false
+                                },
+                                "missing": false
+                            },
+                            {
+                                "id": 17,
+                                "value": {
+                                    "id": "000017",
+                                    "references": {
+                                        "name": "TypeScript",
+                                        "alias": "WantWorkLanguage_TypeScript"
+                                    },
+                                    "derived": false
+                                },
+                                "missing": false
+                            },
+                            {
+                                "id": 18,
+                                "value": {
+                                    "id": "000018",
+                                    "references": {
+                                        "name": "VBA",
+                                        "alias": "WantWorkLanguage_VBA"
+                                    },
+                                    "derived": false
+                                },
+                                "missing": false
+                            },
+                            {
+                                "id": 19,
+                                "value": {
+                                    "id": "000019",
+                                    "references": {
+                                        "name": "Visual Basic 6",
+                                        "alias": "WantWorkLanguage_Visual Basic 6"
+                                    },
+                                    "derived": false
+                                },
+                                "missing": false
+                            },
+                            {
+                                "id": 20,
+                                "value": {
+                                    "id": "000020",
+                                    "references": {
+                                        "name": "CoffeeScript",
+                                        "alias": "WantWorkLanguage_CoffeeScript"
+                                    },
+                                    "derived": false
+                                },
+                                "missing": false
+                            },
+                            {
+                                "id": 21,
+                                "value": {
+                                    "id": "000021",
+                                    "references": {
+                                        "name": "JavaScript",
+                                        "alias": "WantWorkLanguage_JavaScript"
+                                    },
+                                    "derived": false
+                                },
+                                "missing": false
+                            },
+                            {
+                                "id": 22,
+                                "value": {
+                                    "id": "000022",
+                                    "references": {
+                                        "name": "Common Lisp",
+                                        "alias": "WantWorkLanguage_Common Lisp"
+                                    },
+                                    "derived": false
+                                },
+                                "missing": false
+                            },
+                            {
+                                "id": 23,
+                                "value": {
+                                    "id": "000023",
+                                    "references": {
+                                        "name": "Go",
+                                        "alias": "WantWorkLanguage_Go"
+                                    },
+                                    "derived": false
+                                },
+                                "missing": false
+                            },
+                            {
+                                "id": 24,
+                                "value": {
+                                    "id": "000024",
+                                    "references": {
+                                        "name": "Haskell",
+                                        "alias": "WantWorkLanguage_Haskell"
+                                    },
+                                    "derived": false
+                                },
+                                "missing": false
+                            },
+                            {
+                                "id": 25,
+                                "value": {
+                                    "id": "000025",
+                                    "references": {
+                                        "name": "Java",
+                                        "alias": "WantWorkLanguage_Java"
+                                    },
+                                    "derived": false
+                                },
+                                "missing": false
+                            },
+                            {
+                                "id": 26,
+                                "value": {
+                                    "id": "000026",
+                                    "references": {
+                                        "name": "Perl",
+                                        "alias": "WantWorkLanguage_Perl"
+                                    },
+                                    "derived": false
+                                },
+                                "missing": false
+                            },
+                            {
+                                "id": 27,
+                                "value": {
+                                    "id": "000027",
+                                    "references": {
+                                        "name": "PHP",
+                                        "alias": "WantWorkLanguage_PHP"
+                                    },
+                                    "derived": false
+                                },
+                                "missing": false
+                            },
+                            {
+                                "id": 28,
+                                "value": {
+                                    "id": "000028",
+                                    "references": {
+                                        "name": "Python",
+                                        "alias": "WantWorkLanguage_Python"
+                                    },
+                                    "derived": false
+                                },
+                                "missing": false
+                            },
+                            {
+                                "id": 29,
+                                "value": {
+                                    "id": "000029",
+                                    "references": {
+                                        "name": "R",
+                                        "alias": "WantWorkLanguage_R"
+                                    },
+                                    "derived": false
+                                },
+                                "missing": false
+                            },
+                            {
+                                "id": 30,
+                                "value": {
+                                    "id": "000030",
+                                    "references": {
+                                        "name": "Ruby",
+                                        "alias": "WantWorkLanguage_Ruby"
+                                    },
+                                    "derived": false
+                                },
+                                "missing": false
+                            },
+                            {
+                                "id": 31,
+                                "value": {
+                                    "id": "000031",
+                                    "references": {
+                                        "name": "SQL",
+                                        "alias": "WantWorkLanguage_SQL"
+                                    },
+                                    "derived": false
+                                },
+                                "missing": false
+                            },
+                            {
+                                "id": 32,
+                                "value": {
+                                    "id": "000032",
+                                    "references": {
+                                        "name": "Swift",
+                                        "alias": "WantWorkLanguage_Swift"
+                                    },
+                                    "derived": false
+                                },
+                                "missing": false
+                            },
+                            {
+                                "id": 33,
+                                "value": {
+                                    "id": "000033",
+                                    "references": {
+                                        "name": "VB.NET",
+                                        "alias": "WantWorkLanguage_VB_NET"
+                                    },
+                                    "derived": false
+                                },
+                                "missing": false
+                            },
+                            {
+                                "id": 34,
+                                "value": {
+                                    "id": "000034",
+                                    "references": {
+                                        "name": "C++",
+                                        "alias": "WantWorkLanguage_C++"
+                                    },
+                                    "derived": false
+                                },
+                                "missing": false
+                            },
+                            {
+                                "id": 35,
+                                "value": {
+                                    "id": "000035",
+                                    "references": {
+                                        "name": "C",
+                                        "alias": "WantWorkLanguage_C"
+                                    },
+                                    "derived": false
+                                },
+                                "missing": false
+                            }
+                        ],
+                        "subtype": {
+                            "class": "variable"
+                        }
+                    },
+                    "references": {
+                        "subreferences": [
+                            {
+                                "name": "Assembly",
+                                "alias": "WantWorkLanguage_Assembly"
+                            },
+                            {
+                                "name": "C#",
+                                "alias": "WantWorkLanguage_C#"
+                            },
+                            {
+                                "name": "Clojure",
+                                "alias": "WantWorkLanguage_Clojure"
+                            },
+                            {
+                                "name": "Dart",
+                                "alias": "WantWorkLanguage_Dart"
+                            },
+                            {
+                                "name": "Elixir",
+                                "alias": "WantWorkLanguage_Elixir"
+                            },
+                            {
+                                "name": "Erlang",
+                                "alias": "WantWorkLanguage_Erlang"
+                            },
+                            {
+                                "name": "F#",
+                                "alias": "WantWorkLanguage_F#"
+                            },
+                            {
+                                "name": "Groovy",
+                                "alias": "WantWorkLanguage_Groovy"
+                            },
+                            {
+                                "name": "Hack",
+                                "alias": "WantWorkLanguage_Hack"
+                            },
+                            {
+                                "name": "Julia",
+                                "alias": "WantWorkLanguage_Julia"
+                            },
+                            {
+                                "name": "Lua",
+                                "alias": "WantWorkLanguage_Lua"
+                            },
+                            {
+                                "name": "Matlab",
+                                "alias": "WantWorkLanguage_Matlab"
+                            },
+                            {
+                                "name": "Objective-C",
+                                "alias": "WantWorkLanguage_Objective-C"
+                            },
+                            {
+                                "name": "Rust",
+                                "alias": "WantWorkLanguage_Rust"
+                            },
+                            {
+                                "name": "Scala",
+                                "alias": "WantWorkLanguage_Scala"
+                            },
+                            {
+                                "name": "Smalltalk",
+                                "alias": "WantWorkLanguage_Smalltalk"
+                            },
+                            {
+                                "name": "TypeScript",
+                                "alias": "WantWorkLanguage_TypeScript"
+                            },
+                            {
+                                "name": "VBA",
+                                "alias": "WantWorkLanguage_VBA"
+                            },
+                            {
+                                "name": "Visual Basic 6",
+                                "alias": "WantWorkLanguage_Visual Basic 6"
+                            },
+                            {
+                                "name": "CoffeeScript",
+                                "alias": "WantWorkLanguage_CoffeeScript"
+                            },
+                            {
+                                "name": "JavaScript",
+                                "alias": "WantWorkLanguage_JavaScript"
+                            },
+                            {
+                                "name": "Common Lisp",
+                                "alias": "WantWorkLanguage_Common Lisp"
+                            },
+                            {
+                                "name": "Go",
+                                "alias": "WantWorkLanguage_Go"
+                            },
+                            {
+                                "name": "Haskell",
+                                "alias": "WantWorkLanguage_Haskell"
+                            },
+                            {
+                                "name": "Java",
+                                "alias": "WantWorkLanguage_Java"
+                            },
+                            {
+                                "name": "Perl",
+                                "alias": "WantWorkLanguage_Perl"
+                            },
+                            {
+                                "name": "PHP",
+                                "alias": "WantWorkLanguage_PHP"
+                            },
+                            {
+                                "name": "Python",
+                                "alias": "WantWorkLanguage_Python"
+                            },
+                            {
+                                "name": "R",
+                                "alias": "WantWorkLanguage_R"
+                            },
+                            {
+                                "name": "Ruby",
+                                "alias": "WantWorkLanguage_Ruby"
+                            },
+                            {
+                                "name": "SQL",
+                                "alias": "WantWorkLanguage_SQL"
+                            },
+                            {
+                                "name": "Swift",
+                                "alias": "WantWorkLanguage_Swift"
+                            },
+                            {
+                                "name": "VB.NET",
+                                "alias": "WantWorkLanguage_VB_NET"
+                            },
+                            {
+                                "name": "C++",
+                                "alias": "WantWorkLanguage_C++"
+                            },
+                            {
+                                "name": "C",
+                                "alias": "WantWorkLanguage_C"
+                            }
+                        ],
+                        "uniform_basis": false,
+                        "alias": "WantWorkLanguageMR",
+                        "name": "Languages Desired for Work",
+                        "description": "Which of the following languages have you done extensive development work in over the past year, and which do you want to work in over the next year?"
+                    },
+                    "derived": true
+                },
+                {
+                    "type": {
+                        "class": "categorical",
+                        "ordinal": false,
+                        "categories": [
+                            {
+                                "id": 1,
+                                "name": "Selected",
+                                "numeric_value": 1,
+                                "selected": true,
+                                "missing": false
+                            },
+                            {
+                                "id": 0,
+                                "name": "Other",
+                                "numeric_value": 0,
+                                "missing": false
+                            },
+                            {
+                                "id": -1,
+                                "name": "No Data",
+                                "numeric_value": null,
+                                "missing": true
+                            }
+                        ],
+                        "subvariables": [
+                            "000001",
+                            "000002",
+                            "000003",
+                            "000004",
+                            "000005",
+                            "000006",
+                            "000007",
+                            "000008",
+                            "000009",
+                            "000010",
+                            "000011",
+                            "000012",
+                            "000013",
+                            "000014",
+                            "000015",
+                            "000016",
+                            "000017",
+                            "000018",
+                            "000019",
+                            "000020",
+                            "000021",
+                            "000022",
+                            "000023",
+                            "000024",
+                            "000025",
+                            "000026",
+                            "000027",
+                            "000028",
+                            "000029",
+                            "000030",
+                            "000031",
+                            "000032",
+                            "000033",
+                            "000034",
+                            "000035"
+                        ]
+                    },
+                    "references": {
+                        "subreferences": [
+                            {
+                                "name": "Assembly",
+                                "alias": "WantWorkLanguage_Assembly"
+                            },
+                            {
+                                "name": "C#",
+                                "alias": "WantWorkLanguage_C#"
+                            },
+                            {
+                                "name": "Clojure",
+                                "alias": "WantWorkLanguage_Clojure"
+                            },
+                            {
+                                "name": "Dart",
+                                "alias": "WantWorkLanguage_Dart"
+                            },
+                            {
+                                "name": "Elixir",
+                                "alias": "WantWorkLanguage_Elixir"
+                            },
+                            {
+                                "name": "Erlang",
+                                "alias": "WantWorkLanguage_Erlang"
+                            },
+                            {
+                                "name": "F#",
+                                "alias": "WantWorkLanguage_F#"
+                            },
+                            {
+                                "name": "Groovy",
+                                "alias": "WantWorkLanguage_Groovy"
+                            },
+                            {
+                                "name": "Hack",
+                                "alias": "WantWorkLanguage_Hack"
+                            },
+                            {
+                                "name": "Julia",
+                                "alias": "WantWorkLanguage_Julia"
+                            },
+                            {
+                                "name": "Lua",
+                                "alias": "WantWorkLanguage_Lua"
+                            },
+                            {
+                                "name": "Matlab",
+                                "alias": "WantWorkLanguage_Matlab"
+                            },
+                            {
+                                "name": "Objective-C",
+                                "alias": "WantWorkLanguage_Objective-C"
+                            },
+                            {
+                                "name": "Rust",
+                                "alias": "WantWorkLanguage_Rust"
+                            },
+                            {
+                                "name": "Scala",
+                                "alias": "WantWorkLanguage_Scala"
+                            },
+                            {
+                                "name": "Smalltalk",
+                                "alias": "WantWorkLanguage_Smalltalk"
+                            },
+                            {
+                                "name": "TypeScript",
+                                "alias": "WantWorkLanguage_TypeScript"
+                            },
+                            {
+                                "name": "VBA",
+                                "alias": "WantWorkLanguage_VBA"
+                            },
+                            {
+                                "name": "Visual Basic 6",
+                                "alias": "WantWorkLanguage_Visual Basic 6"
+                            },
+                            {
+                                "name": "CoffeeScript",
+                                "alias": "WantWorkLanguage_CoffeeScript"
+                            },
+                            {
+                                "name": "JavaScript",
+                                "alias": "WantWorkLanguage_JavaScript"
+                            },
+                            {
+                                "name": "Common Lisp",
+                                "alias": "WantWorkLanguage_Common Lisp"
+                            },
+                            {
+                                "name": "Go",
+                                "alias": "WantWorkLanguage_Go"
+                            },
+                            {
+                                "name": "Haskell",
+                                "alias": "WantWorkLanguage_Haskell"
+                            },
+                            {
+                                "name": "Java",
+                                "alias": "WantWorkLanguage_Java"
+                            },
+                            {
+                                "name": "Perl",
+                                "alias": "WantWorkLanguage_Perl"
+                            },
+                            {
+                                "name": "PHP",
+                                "alias": "WantWorkLanguage_PHP"
+                            },
+                            {
+                                "name": "Python",
+                                "alias": "WantWorkLanguage_Python"
+                            },
+                            {
+                                "name": "R",
+                                "alias": "WantWorkLanguage_R"
+                            },
+                            {
+                                "name": "Ruby",
+                                "alias": "WantWorkLanguage_Ruby"
+                            },
+                            {
+                                "name": "SQL",
+                                "alias": "WantWorkLanguage_SQL"
+                            },
+                            {
+                                "name": "Swift",
+                                "alias": "WantWorkLanguage_Swift"
+                            },
+                            {
+                                "name": "VB.NET",
+                                "alias": "WantWorkLanguage_VB_NET"
+                            },
+                            {
+                                "name": "C++",
+                                "alias": "WantWorkLanguage_C++"
+                            },
+                            {
+                                "name": "C",
+                                "alias": "WantWorkLanguage_C"
+                            }
+                        ],
+                        "uniform_basis": false,
+                        "alias": "WantWorkLanguageMR",
+                        "name": "Languages Desired for Work",
+                        "description": "Which of the following languages have you done extensive development work in over the past year, and which do you want to work in over the next year?"
+                    },
+                    "derived": true
+                }
+            ],
+            "measures": {
+                "count": {
+                    "metadata": {
+                        "type": {
+                            "class": "numeric",
+                            "integer": true,
+                            "missing_reasons": {
+                                "No Data": -1
+                            },
+                            "missing_rules": {
+
+                            }
+                        },
+                        "references": {
+
+                        },
+                        "derived": true
+                    },
+                    "data": [
+                        89,
+                        1409,
+                        136,
+                        314,
+                        1184,
+                        136,
+                        82,
+                        1416,
+                        136,
+                        22,
+                        1476,
+                        136,
+                        70,
+                        1428,
+                        136,
+                        67,
+                        1431,
+                        136,
+                        88,
+                        1410,
+                        136,
+                        43,
+                        1455,
+                        136,
+                        18,
+                        1480,
+                        136,
+                        155,
+                        1343,
+                        136,
+                        69,
+                        1429,
+                        136,
+                        120,
+                        1378,
+                        136,
+                        65,
+                        1433,
+                        136,
+                        105,
+                        1393,
+                        136,
+                        257,
+                        1241,
+                        136,
+                        24,
+                        1474,
+                        136,
+                        170,
+                        1328,
+                        136,
+                        44,
+                        1454,
+                        136,
+                        23,
+                        1475,
+                        136,
+                        51,
+                        1447,
+                        136,
+                        591,
+                        907,
+                        136,
+                        44,
+                        1454,
+                        136,
+                        289,
+                        1209,
+                        136,
+                        150,
+                        1348,
+                        136,
+                        418,
+                        1080,
+                        136,
+                        65,
+                        1433,
+                        136,
+                        149,
+                        1349,
+                        136,
+                        915,
+                        583,
+                        136,
+                        815,
+                        683,
+                        136,
+                        143,
+                        1355,
+                        136,
+                        594,
+                        904,
+                        136,
+                        148,
+                        1350,
+                        136,
+                        24,
+                        1474,
+                        136,
+                        420,
+                        1078,
+                        136,
+                        255,
+                        1243,
+                        136
+                    ],
+                    "n_missing": 136
+                }
+            },
+            "missing": 136,
+            "filter_stats": {
+                "is_cat_date": false,
+                "filtered": {
+                    "unweighted": {
+                        "selected": 1634,
+                        "other": 0,
+                        "missing": 0
+                    },
+                    "weighted": {
+                        "selected": 1634,
+                        "other": 0,
+                        "missing": 0
+                    }
+                },
+                "filtered_complete": {
+                    "unweighted": {
+                        "selected": 1634,
+                        "other": 0,
+                        "missing": 0
+                    },
+                    "weighted": {
+                        "selected": 1634,
+                        "other": 0,
+                        "missing": 0
+                    }
+                }
+            },
+            "unfiltered": {
+                "unweighted_n": 1634,
+                "weighted_n": 1634
+            },
+            "filtered": {
+                "unweighted_n": 1634,
+                "weighted_n": 1634
+            },
+            "element": "crunch:cube"
+        },
+        "query": {
+            "dimensions": [
+                {
+                    "function": "dimension",
+                    "args": [
+                        {
+                            "function": "as_selected",
+                            "args": [
+                                {
+                                    "variable": "/api/datasets/bbe3eb/variables/a33490/"
+                                }
+                            ]
+                        },
+                        {
+                            "value": "subvariables"
+                        }
+                    ]
+                },
+                {
+                    "function": "as_selected",
+                    "args": [
+                        {
+                            "variable": "/api/datasets/bbe3eb/variables/a33490/"
+                        }
+                    ]
+                }
+            ],
+            "measures": {
+                "count": {
+                    "function": "cube_count",
+                    "args": [
+
+                    ]
+                }
+            },
+            "weight": null
+        },
+        "query_environment": {
+            "filter": [
+
+            ]
+        }
+    }
+}

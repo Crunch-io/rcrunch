@@ -1,0 +1,20 @@
+{
+    "element": "shoji:catalog",
+    "self": "/api/datasets/bbe3eb/folders/secure/",
+    "catalogs": {
+        "parents": "/api/datasets/bbe3eb/folders/secure/parents/",
+        "variables": "/api/datasets/bbe3eb/folders/secure/variables/"
+    },
+    "index": {
+
+    },
+    "body": {
+        "name": "Secure",
+        "path": "|"
+    },
+    "graph": [
+
+    ],
+    "size": 0,
+    "local_size": 0
+}

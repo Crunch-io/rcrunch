@@ -1,0 +1,203 @@
+{
+    "element": "shoji:catalog",
+    "self": "/api/datasets/bbe3eb/variables/?relative=on",
+    "views": {
+        "suggest_alias": "/api/datasets/bbe3eb/variables/suggest_alias/"
+    },
+    "orders": {
+        "hier": "/api/datasets/bbe3eb/variables/hier/",
+        "favorites": "/api/datasets/bbe3eb/variables/favorites/",
+        "weights": "/api/datasets/bbe3eb/variables/weights/"
+    },
+    "description": "Catalog of Variables of this dataset",
+    "index": {
+        "000019/": {
+            "name": "Respondent",
+            "description": "Respondent ID number",
+            "notes": "",
+            "alias": "Respondent",
+            "discarded": false,
+            "secure": false,
+            "hidden": false,
+            "derived": false,
+            "id": "000019",
+            "type": "numeric"
+        },
+        "000017/": {
+            "name": "Professional",
+            "description": "Which of the following best describes you?",
+            "notes": "",
+            "alias": "Professional",
+            "discarded": false,
+            "secure": false,
+            "hidden": false,
+            "derived": false,
+            "id": "000017",
+            "type": "categorical",
+            "scale": "interval"
+        },
+        "000001/": {
+            "name": "CompanySize",
+            "description": "In terms of the number of employees, how large is the company or organization you work for?",
+            "notes": "",
+            "alias": "CompanySize",
+            "discarded": false,
+            "secure": false,
+            "hidden": false,
+            "derived": false,
+            "id": "000001",
+            "type": "categorical",
+            "scale": "interval"
+        },
+        "000000/": {
+            "name": "CareerSatisfaction",
+            "description": "Career satisfaction rating",
+            "notes": "",
+            "alias": "CareerSatisfaction",
+            "discarded": false,
+            "secure": false,
+            "hidden": false,
+            "derived": false,
+            "id": "000000",
+            "type": "numeric"
+        },
+        "000016/": {
+            "name": "JobSatisfaction",
+            "description": "Job satisfaction rating",
+            "notes": "",
+            "alias": "JobSatisfaction",
+            "discarded": false,
+            "secure": false,
+            "hidden": false,
+            "derived": false,
+            "id": "000016",
+            "type": "numeric"
+        },
+        "000004/": {
+            "name": "Gender",
+            "description": "Which of the following do you currently identify as?",
+            "notes": "",
+            "alias": "Gender",
+            "discarded": false,
+            "secure": false,
+            "hidden": false,
+            "derived": false,
+            "id": "000004",
+            "type": "categorical",
+            "scale": "interval"
+        },
+        "000018/": {
+            "name": "Race",
+            "description": "Which of the following do you identify as?",
+            "notes": "",
+            "alias": "Race",
+            "discarded": false,
+            "secure": false,
+            "hidden": false,
+            "derived": false,
+            "id": "000018",
+            "type": "categorical",
+            "scale": "interval"
+        },
+        "000002/": {
+            "name": "Country",
+            "description": "In which country do you currently live?",
+            "notes": "",
+            "alias": "Country",
+            "discarded": false,
+            "secure": false,
+            "hidden": false,
+            "derived": false,
+            "id": "000002",
+            "type": "categorical",
+            "scale": "interval"
+        },
+        "000020/": {
+            "name": "Salary",
+            "description": "What is your current annual base salary, before taxes, and excluding bonuses, grants, or other compensation?",
+            "notes": "",
+            "alias": "Salary",
+            "discarded": false,
+            "secure": false,
+            "hidden": false,
+            "derived": false,
+            "id": "000020",
+            "type": "numeric"
+        },
+        "000003/": {
+            "name": "ExpectedSalary",
+            "description": "You said before that you are currently learning how to program. When you have completed your studies, what annual salary do you expect to earn in your first job after graduation?",
+            "notes": "",
+            "alias": "ExpectedSalary",
+            "discarded": false,
+            "secure": false,
+            "hidden": false,
+            "derived": false,
+            "id": "000003",
+            "type": "numeric"
+        },
+        "000021/": {
+            "name": "TabsSpaces",
+            "description": "Tabs or spaces?",
+            "notes": "",
+            "alias": "TabsSpaces",
+            "discarded": false,
+            "secure": false,
+            "hidden": false,
+            "derived": false,
+            "id": "000021",
+            "type": "categorical",
+            "scale": "interval"
+        },
+        "000022/": {
+            "name": "WantWorkLanguage",
+            "description": "Which of the following languages have you done extensive development work in over the past year, and which do you want to work in over the next year?",
+            "notes": "",
+            "alias": "WantWorkLanguage",
+            "discarded": false,
+            "secure": false,
+            "hidden": false,
+            "derived": false,
+            "id": "000022",
+            "type": "text"
+        },
+        "000005/": {
+            "name": "HaveWorkedLanguage",
+            "description": "Which of the following languages have you done extensive development work in over the past year, and which do you want to work in over the next year?",
+            "notes": "",
+            "alias": "HaveWorkedLanguage",
+            "discarded": false,
+            "secure": false,
+            "hidden": false,
+            "derived": false,
+            "id": "000005",
+            "type": "text"
+        },
+        "e14c3f/": {
+            "name": "Importance in Hiring Process",
+            "description": "",
+            "notes": "",
+            "alias": "ImportantHiring",
+            "discarded": false,
+            "secure": false,
+            "hidden": false,
+            "derived": false,
+            "id": "e14c3f",
+            "type": "categorical_array",
+            "scale": "interval",
+            "subvariables_catalog": "e14c3f/subvariables/",
+            "subvariables": [
+                "e14c3f/subvariables/000006/",
+                "e14c3f/subvariables/000014/",
+                "e14c3f/subvariables/000007/",
+                "e14c3f/subvariables/000011/",
+                "e14c3f/subvariables/000012/",
+                "e14c3f/subvariables/000008/",
+                "e14c3f/subvariables/000015/",
+                "e14c3f/subvariables/000009/",
+                "e14c3f/subvariables/000013/",
+                "e14c3f/subvariables/000010/"
+            ]
+        }
+    }
+}
