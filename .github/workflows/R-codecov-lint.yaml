@@ -9,8 +9,6 @@ name: test-coverage-and-lint
 jobs:
   test-coverage:
     runs-on: ubuntu-latest
-    env:
-      CODECOV_TOKEN: ${{ secrets.CODECOV_TOKEN }}
 
     steps:
       - uses: actions/checkout@v3
@@ -35,8 +33,23 @@ jobs:
         run: Rscript 'dev-misc/compress-mocks.R'
 
       - name: Test coverage
-        run: covr::codecov()
+        run: |
+          cov <- covr::package_coverage(
+            quiet = FALSE,
+            clean = FALSE,
+            install_path = file.path(normalizePath(Sys.getenv("RUNNER_TEMP"), winslash = "/"), "package")
+          )
+          print(cov)
+          covr::to_cobertura(cov)
         shell: Rscript {0}
+
+      - uses: coverallsapp/github-action@v2
+        with:
+          github-token: ${{ secrets.GITHUB_TOKEN }}
+          file: ./cobertura.xml
+          format: cobertura
+          # Fail if error if not on PR
+          fail-on-error: ${{ github.event_name != 'pull_request' }}
 
       - name: lintr
         run: lintr::lint_package()
