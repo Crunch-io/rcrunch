@@ -197,17 +197,16 @@ with_mock_crunch({
         expected <- VariableDefinition(
             derivation = zfunc(
                 "select_categories", zfunc(
-                    "array", list(
-                        list(lapply(trees, function(tree) {
-                            return(createSubvarDeriv(ds2$delimed_text,
-                                str = tree,
-                                delim = "; ",
-                                selected = "Yes",
-                                not_selected = "No",
-                                unanswered = NA
-                            ))
-                        })),
-                    )
+                    "array",
+                    lapply(trees, function(tree) {
+                        return(createSubvarDeriv(ds2$delimed_text,
+                            str = tree,
+                            delim = "; ",
+                            selected = "Yes",
+                            not_selected = "No",
+                            unanswered = NA
+                        ))
+                    })
                 ),
                 list(value = I("selected"))
             ),
@@ -228,15 +227,14 @@ with_mock_crunch({
         expect_json_equivalent(
             deriveArray(
                 subvariables = list(VariableDefinition(ds$gender == "Male", name = "male")),
-                name = "Gender MR",
-                numeric = FALSE
+                name = "Gender MR"
             ),
             list(
                 name = "Gender MR",
                 derivation = list(
                     `function` = "array",
                     args = list(
-                        c(zcl(ds$gender == "Male"), list(references = list(name = "male")))
+                        list(c(zcl(ds$gender == "Male"), list(references = list(name = "male"))))
                     )
                 ),
                 derived = FALSE
@@ -248,8 +246,7 @@ with_mock_crunch({
         expect_json_equivalent(
             deriveArray(
                 subvariables = list(VariableDefinition(ds$birthyr + 10, name = "birthyr + 10")),
-                name = "birthyr addition",
-                numeric = TRUE
+                name = "birthyr addition"
             ),
             list(
                 derived = FALSE,

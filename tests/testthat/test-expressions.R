@@ -356,7 +356,7 @@ if (tolower(Sys.info()[["sysname"]]) != "windows") {
         test_that("makeFrame from expressions expression works", {
             expect_json_equivalent(
                 makeFrame(
-                    list(VariableDefinition(ds$gender == "Male", name = "male")),
+                    list(VariableDefinition(ds$gender == "Male", name = "male"))
                 )@expression,
                 list(
                     `function` = "array",
@@ -366,29 +366,6 @@ if (tolower(Sys.info()[["sysname"]]) != "windows") {
                         )
                     )
                 )
-            )
-        })
-
-        test_that("makeFrame from expressions expression requires numeric arg", {
-            expect_error(
-                deriveArray(
-                    subvariables = list(VariableDefinition(ds$gender == "Male", name = "male")),
-                    name = "Gender MR"
-                ),
-                "Could not guess array type, specify `numeric` argument in `makeFrame()`",
-                fixed = TRUE
-            )
-        })
-
-        test_that("makeFrame type checks numeric arg", {
-            expect_error(
-                deriveArray(
-                    subvariables = list(VariableDefinition(ds$gender == "Male", name = "male")),
-                    name = "Gender MR",
-                    numeric = "WRONG"
-                ),
-                "Expected `numeric` argument of `makeFrame()` to be TRUE or FALSE",
-                fixed = TRUE
             )
         })
 
