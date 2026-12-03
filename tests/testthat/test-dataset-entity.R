@@ -678,12 +678,20 @@ if (tolower(Sys.info()[["sysname"]]) != "windows") {
             })
             test_that("Setting default weight", {
                 settings(ds)$weight <- self(ds$name)
-                expect_identical(settings(ds)$weight, self(ds$name))
+                ## We're in weird limbo, where either the preferences can be stored
+                ## as a url in `weight` (legacy behavior) or as alias in `weight_alias`
+                expect_true(
+                    identical(settings(ds)$weight, self(ds$name)) ||
+                        identical(settings(ds)$weight_alias, "name")
+                )
                 ## And it should now be in the weight variables order too
-                expect_identical(urls(ShojiOrder(crGET(shojiURL(
-                    variables(ds),
-                    "orders", "weights"
-                )))), self(ds$name))
+                weight_url <- urls(ShojiOrder(crGET(shojiURL(variables(ds), "orders", "weights"))))
+                expect_true(
+                    # ID based URL
+                    identical(weight_url, self(ds$name)) ||
+                        # OR alias based URL
+                        identical(weight_url, paste0(self(ds), "vars/name/"))
+                )
                 ## Can also remove the setting
                 settings(ds)$weight <- NULL
                 expect_null(settings(ds)$weight)
