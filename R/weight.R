@@ -22,7 +22,10 @@ NULL
 #' @export
 setMethod("weight", "CrunchDataset", function(x) {
     prefs <- ShojiEntity(crGET(shojiURL(x, "fragments", "preferences")))
-    w <- prefs$weight
+    # Get either the weight's alias (if backend is behaving the new way)
+    # or the id (if we have legacy behavior). Either work because
+    # you can subset a variables catalog by url or alias
+    w <- prefs[["weight_alias"]] %||% prefs[["weight"]]
     if (!is.null(w)) {
         # we need the full dataset here because we might have been given a
         # subset of the dataset, and we still need to be able to find the
@@ -98,6 +101,13 @@ setMethod(
 setMethod("weightVariables", "VariableCatalog", function(x) {
     ## Get weight variable order
     ord <- VariableOrder(crGET(shojiURL(x, "orders", "weights")))
+    ## The order may use alias based URLs even if variables catalog does not
+    ## If so, replace index entries with alias based URLs so we can sort
+    if (any(grepl("/vars/", as.character(ord@graph)))) {
+        names(x@index) <- vapply(x@index, function(var) {
+            paste0(datasetReference(x), "vars/", var$alias, "/")
+        }, character(1), USE.NAMES = FALSE)
+    }
     ## Subset weight variable catalog with it
     vars <- x[ord]
     ## Return the names/aliases
@@ -150,6 +160,13 @@ modifyWeightVariables <- function(x, vars, type = "append") {
     varcat <- allVariables(x)
     new <- old <- crGET(shojiURL(varcat, "orders", "weights"))
 
+    ## Transitioning to using alias based URLs for order
+    if (any(grepl("/vars/", as.character(old$graph)))) {
+        get_var_url <- function(x) paste0(datasetReference(old$self), "vars/", alias(x), "/")
+    } else {
+        get_var_url <- self
+    }
+
     ## Values can be NULL in order to clear the weight variables, a
     ## character vector to indicate the aliases which should be set as weight variables,
     ## a single variable to add to the list of weight variables or a list of the
@@ -191,11 +208,11 @@ modifyWeightVariables <- function(x, vars, type = "append") {
             halt(serialPaste(var_names[!all_var]), err_text)
         }
         if (type == "append") {
-            new$graph <- unique(c(old$graph, lapply(vars, self)))
+            new$graph <- unique(c(old$graph, lapply(vars, get_var_url)))
         } else if (type == "remove") {
-            new$graph <- setdiff(old$graph, lapply(vars, self))
+            new$graph <- setdiff(old$graph, lapply(vars, get_var_url))
         } else if (type == "replace") {
-            new$graph <- lapply(vars, self)
+            new$graph <- lapply(vars, get_var_url)
         }
     }
     if (!identical(old, new)) {
