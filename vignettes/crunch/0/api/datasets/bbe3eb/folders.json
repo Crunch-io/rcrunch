@@ -1,0 +1,18 @@
+{
+    "element": "shoji:catalog",
+    "self": "/api/datasets/bbe3eb/folders/",
+    "catalogs": {
+        "public": "/api/datasets/bbe3eb/folders/public/",
+        "personal": "/api/datasets/bbe3eb/folders/personal/",
+        "parents": "/api/datasets/bbe3eb/folders/public/parents/",
+        "hidden": "/api/datasets/bbe3eb/folders/hidden/",
+        "secure": "/api/datasets/bbe3eb/folders/secure/"
+    },
+    "description": "The collection of variable folders for this dataset. Individual folders are available at folders/{id}/, but their arrangement is represented by multiple \"folder trees\", which you can visit recursively as the user navigates the tree.",
+    "views": {
+        "script": "/api/datasets/bbe3eb/folders/script/"
+    },
+    "index": {
+
+    }
+}

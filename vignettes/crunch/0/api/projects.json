@@ -2,11 +2,25 @@
     "element": "shoji:catalog",
     "self": "/api/projects/",
     "catalogs": {
-        "personal": "/api/projects/personal/",
         "shared": "/api/projects/shared/",
         "recents": "/api/projects/recents/"
     },
     "index": {
+        "/api/projects/0fb1a3/": {
+            "name": "Crunch design team test",
+            "id": "0fb1a3",
+            "account": "/api/accounts/00001/",
+            "description": "",
+            "permissions": {
+                "view": true,
+                "edit": false
+            },
+            "type": "project",
+            "modification_time": "2026-09-01T13:46:16.713000",
+            "access_time": "2025-10-20T18:05:47.159000",
+            "suspended": false,
+            "subproject_count": 5
+        },
         "/api/projects/10b046/": {
             "name": "tests-shiny.crunch.utils",
             "id": "10b046",
@@ -47,10 +61,10 @@
                 "edit": true
             },
             "type": "project",
-            "modification_time": "2024-11-21T19:04:24.194000",
-            "access_time": "2024-11-21T19:04:27.085000",
+            "modification_time": "2026-12-02T21:17:29.648000",
+            "access_time": "2026-12-02T21:45:02.499000",
             "suspended": false,
-            "subproject_count": 1
+            "subproject_count": 0
         },
         "/api/projects/5c7dfd/": {
             "name": "DRNS",
@@ -67,21 +81,6 @@
             "suspended": false,
             "subproject_count": 0
         },
-        "/api/projects/7ef526/": {
-            "name": "RCRUNCH TESTS",
-            "id": "7ef526",
-            "account": "/api/accounts/00001/",
-            "description": "",
-            "permissions": {
-                "view": true,
-                "edit": true
-            },
-            "type": "project",
-            "modification_time": "2024-11-13T14:37:15.945000",
-            "access_time": "2024-11-13T14:37:21.158000",
-            "suspended": false,
-            "subproject_count": 0
-        },
         "/api/projects/817f65/": {
             "name": "Automation testing",
             "id": "817f65",
@@ -92,25 +91,10 @@
                 "edit": true
             },
             "type": "project",
-            "modification_time": "2024-09-05T17:24:05.688000",
-            "access_time": "2024-09-05T17:26:07.987000",
+            "modification_time": "2025-03-10T18:24:02.834000",
+            "access_time": "2025-07-21T21:19:38.616000",
             "suspended": false,
             "subproject_count": 4
-        },
-        "/api/projects/8722a3/": {
-            "name": "RCRUNCH_TESTS",
-            "id": "8722a3",
-            "account": "/api/accounts/00001/",
-            "description": "",
-            "permissions": {
-                "view": true,
-                "edit": true
-            },
-            "type": "project",
-            "modification_time": null,
-            "access_time": null,
-            "suspended": false,
-            "subproject_count": 0
         },
         "/api/projects/8fd3b9/": {
             "name": "abc",
@@ -137,10 +121,10 @@
                 "edit": true
             },
             "type": "project",
-            "modification_time": null,
-            "access_time": null,
+            "modification_time": "2025-02-18T20:48:10.699000",
+            "access_time": "2025-05-14T20:28:43.179000",
             "suspended": false,
-            "subproject_count": 0
+            "subproject_count": 1
         },
         "/api/projects/bb75fc/": {
             "name": "rcrunch fixture project",
@@ -153,7 +137,7 @@
             },
             "type": "project",
             "modification_time": "2020-05-06T23:40:52.473000",
-            "access_time": "2021-03-25T20:35:35.330000",
+            "access_time": "2026-02-23T21:02:35.940000",
             "suspended": false,
             "subproject_count": 0
         },
@@ -167,10 +151,25 @@
                 "edit": false
             },
             "type": "project",
-            "modification_time": "2023-09-12T09:18:48.474000",
-            "access_time": "2024-06-05T17:57:25.202000",
+            "modification_time": "2026-11-19T13:16:11.669000",
+            "access_time": "2025-12-08T19:26:54.694000",
             "suspended": false,
             "subproject_count": 0
+        },
+        "/api/projects/cdba2c/": {
+            "name": "Personal Folders",
+            "id": "cdba2c",
+            "account": "/api/accounts/00001/",
+            "description": "",
+            "permissions": {
+                "view": true,
+                "edit": false
+            },
+            "type": "project",
+            "modification_time": "2026-12-01T14:58:01.976000",
+            "access_time": "2026-01-29T19:51:54.304000",
+            "suspended": false,
+            "subproject_count": 117
         },
         "/api/projects/d32811/": {
             "name": "Vegetables fixture",
@@ -182,8 +181,8 @@
                 "edit": true
             },
             "type": "project",
-            "modification_time": "2024-11-13T15:38:24.226000",
-            "access_time": "2024-11-13T17:53:21.269000",
+            "modification_time": "2026-11-09T15:01:15.707000",
+            "access_time": "2026-11-03T18:19:47.442000",
             "suspended": false,
             "subproject_count": 1
         },
@@ -197,8 +196,8 @@
                 "edit": true
             },
             "type": "project",
-            "modification_time": "2025-01-08T19:21:25.990000",
-            "access_time": "2025-01-09T20:16:48.835000",
+            "modification_time": "2026-09-25T21:16:57.894000",
+            "access_time": "2026-11-03T18:19:05.290000",
             "suspended": false,
             "subproject_count": 1
         },
@@ -213,7 +212,7 @@
             },
             "type": "project",
             "modification_time": "2024-07-11T11:22:43.120000",
-            "access_time": "2024-09-24T19:49:47.630000",
+            "access_time": "2025-09-25T18:49:34.227000",
             "suspended": false,
             "subproject_count": 0
         },
@@ -241,8 +240,8 @@
             "edit": true
         },
         "auth_role_names": null,
-        "modification_time": "2025-01-08T19:21:25.990000",
-        "access_time": "2025-01-09T20:16:48.835000",
+        "modification_time": "2026-12-02T21:17:29.648000",
+        "access_time": "2026-12-02T21:45:02.499000",
         "suspended": false,
         "homepage": null,
         "path": "Projects catalog"

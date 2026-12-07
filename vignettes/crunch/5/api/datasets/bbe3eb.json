@@ -1,0 +1,234 @@
+{
+    "element": "shoji:entity",
+    "self": "/api/datasets/bbe3eb/",
+    "catalogs": {
+        "filters": "/api/datasets/bbe3eb/filters/",
+        "variables": "/api/datasets/bbe3eb/variables/",
+        "vars": "/api/datasets/bbe3eb/vars/",
+        "folders": "/api/datasets/bbe3eb/folders/",
+        "batches": "/api/datasets/bbe3eb/batches/",
+        "multitables": "/api/datasets/bbe3eb/multitables/",
+        "permissions": "/api/datasets/bbe3eb/permissions/",
+        "savepoints": "/api/datasets/bbe3eb/savepoints/",
+        "actions": "/api/datasets/bbe3eb/actions/",
+        "tags": "/api/datasets/bbe3eb/tags/",
+        "scripts": "/api/datasets/bbe3eb/scripts/",
+        "taxonomies": "/api/datasets/bbe3eb/taxonomies/",
+        "forks": "/api/datasets/bbe3eb/forks/",
+        "teams": "/api/datasets/bbe3eb/teams/",
+        "user_teams": "/api/datasets/bbe3eb/user_teams/{user_id}/",
+        "decks": "/api/datasets/bbe3eb/decks/",
+        "dashboards": "/api/datasets/bbe3eb/dashboards/",
+        "views": "/api/datasets/bbe3eb/views/",
+        "boxdata": "/api/datasets/bbe3eb/boxdata/",
+        "parent": "/api/projects/b93ec9/datasets/",
+        "project": "/api/projects/b93ec9/",
+        "variables_by_type": "/api/datasets/bbe3eb/variables/?type={type}",
+        "vars_by_type": "/api/datasets/bbe3eb/vars/?type={type}"
+    },
+    "fragments": {
+        "preferences": "/api/datasets/bbe3eb/preferences/",
+        "settings": "/api/datasets/bbe3eb/settings/",
+        "bucket_suggestion": "/api/datasets/bbe3eb/bucket_suggestion/",
+        "publish": "/api/datasets/bbe3eb/publish/",
+        "schema": "/api/datasets/bbe3eb/schema/",
+        "table": "/api/datasets/bbe3eb/table/",
+        "exclusion": "/api/datasets/bbe3eb/exclusion/",
+        "state": "/api/datasets/bbe3eb/state/",
+        "stream": "/api/datasets/bbe3eb/stream/",
+        "archive_restore": "/api/datasets/bbe3eb/archive_restore/",
+        "pk": "/api/datasets/bbe3eb/pk/"
+    },
+    "views": {
+        "sources": "/api/datasets/bbe3eb/sources/",
+        "var_by_alias": "/api/datasets/bbe3eb/var_by_alias/",
+        "summary": "/api/datasets/bbe3eb/summary/",
+        "cube": "/api/datasets/bbe3eb/cube/",
+        "second_order_analysis": "/api/datasets/bbe3eb/second_order_analysis/",
+        "export": "/api/datasets/bbe3eb/export/",
+        "aggregate": "/api/datasets/bbe3eb/aggregate/",
+        "conversations": "/api/datasets/bbe3eb/conversations/",
+        "applied_filters": "/api/datasets/bbe3eb/filters/applied/"
+    },
+    "urls": {
+        "variables_weights_url": "/api/datasets/bbe3eb/variables_weights/",
+        "user_url": "/api/users/27a158/",
+        "owner_url": "/api/projects/b93ec9/",
+        "editor_url": "/api/users/27a158/"
+    },
+    "description": "Detail for a given dataset",
+    "body": {
+        "account": "/api/accounts/00001/",
+        "id": "bbe3eb",
+        "name": "Stack Overflow Developer Survey 2017",
+        "type": "dataset",
+        "description": "Subset of the main survey, restricted to self-reported R users",
+        "folder_card_label": "",
+        "notes": "",
+        "path": "examples|rcrunch vignette data|Stack Overflow Developer Survey 2017",
+        "datasource_id": null,
+        "streaming": "no",
+        "archived": false,
+        "is_published": true,
+        "voices": false,
+        "project": "/api/projects/b93ec9/",
+        "project_name": "rcrunch vignette data",
+        "current_editor": "/api/users/27a158/",
+        "current_editor_name": "Greg",
+        "maintainer": "/api/users/27a158/",
+        "language": "",
+        "app_settings": {
+            "profiles_mode": false,
+            "report_issue_url": "https://yougov.com"
+        },
+        "palette": {
+            "brand": {
+                "primary": "#0064a4",
+                "secondary": "#107e64",
+                "message": "#712480"
+            },
+            "analysis": [
+                {
+                    "palette": [
+                        "#340043",
+                        "#640083",
+                        "#9100bf",
+                        "#c300ff",
+                        "#e17fff"
+                    ],
+                    "default": false,
+                    "name": "purple palette",
+                    "type": "qualitative"
+                },
+                {
+                    "palette": [
+                        "#4fc3f7",
+                        "#4dd0e1",
+                        "#4db6ac",
+                        "#81c783",
+                        "#aed581",
+                        "#dce775",
+                        "#cddc39",
+                        "#fdae6b"
+                    ],
+                    "default": false,
+                    "name": "Green Palette for dashboard",
+                    "type": "qualitative"
+                },
+                {
+                    "palette": [
+                        "#00bcd4",
+                        "#9575cd",
+                        "#ffa299",
+                        "#4c8cb8",
+                        "#303f9f",
+                        "#0097a7",
+                        "#8fb7ae",
+                        "#d4e3e0",
+                        "#d1c4e9"
+                    ],
+                    "default": true,
+                    "name": "Rainbow",
+                    "type": "qualitative"
+                },
+                {
+                    "palette": [
+                        "#bf1001",
+                        "#ff1600",
+                        "#0064A4",
+                        "#0074bf",
+                        "#ffa299",
+                        "#019cff",
+                        "#80cdff",
+                        "#e0e0e0"
+                    ],
+                    "default": false,
+                    "name": "France palette",
+                    "type": "qualitative"
+                },
+                {
+                    "palette": [
+                        "#202020",
+                        "#d32f2f",
+                        "#bf1001",
+                        "#fbc02e",
+                        "#ff1600",
+                        "#ffa299",
+                        "#ffce00",
+                        "#ffe67f",
+                        "#fff9c4"
+                    ],
+                    "default": false,
+                    "name": "Germany palette",
+                    "type": "qualitative"
+                },
+                {
+                    "palette": [
+                        "#2d4e68",
+                        "#a4c242",
+                        "#406680",
+                        "#dfe590",
+                        "#6992a8",
+                        "#618630"
+                    ],
+                    "default": false,
+                    "name": "Homeware Haven",
+                    "type": "qualitative"
+                },
+                {
+                    "palette": [
+                        "#be1622",
+                        "#7f0a00",
+                        "#ffa299",
+                        "#999999",
+                        "#5f5f5f",
+                        "#e0e0e0",
+                        "#430400"
+                    ],
+                    "default": false,
+                    "name": "Heart&Home",
+                    "type": "qualitative"
+                }
+            ]
+        },
+        "logo": {
+            "large": "",
+            "small": "",
+            "favicon": ""
+        },
+        "feature_flags": {
+
+        },
+        "project_inherited_settings": {
+            "restrict_sharing_artifacts": false
+        },
+        "view_of": null,
+        "size": {
+            "rows": 1634,
+            "columns": 15,
+            "variables": 15,
+            "unfiltered_rows": 1634,
+            "derivations": 1
+        },
+        "creation_time": "2026-12-02T21:45:30.878000",
+        "modification_time": "2026-12-02T21:45:42.322000",
+        "start_date": null,
+        "end_date": null,
+        "access_time": "2026-12-02T21:45:30.767000",
+        "permissions": {
+            "view": true,
+            "edit": true
+        }
+    },
+    "orders": {
+        "variables_weights": "/api/datasets/bbe3eb/variables/weights/",
+        "favorites": "/api/datasets/bbe3eb/variables/favorites/",
+        "variables_hier": "/api/datasets/bbe3eb/variables/hier/"
+    },
+    "folder_trees": {
+        "public": "folders/public/",
+        "personal": "folders/personal/",
+        "hidden": "folders/hidden/",
+        "secure": "folders/secure/"
+    }
+}

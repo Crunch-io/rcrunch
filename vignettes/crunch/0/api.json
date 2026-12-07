@@ -5,6 +5,9 @@
         "public": "/api/public/",
         "sources": "/api/sources/",
         "datasources": "/api/datasources/",
+        "datasourcescripts": "/api/datasourcescripts/",
+        "datadestinations": "/api/datadestinations/",
+        "notifications": "/api/notifications/",
         "users": "/api/users/",
         "datasets": "/api/datasets/",
         "teams": "/api/teams/",
@@ -14,17 +17,21 @@
         "documents": "/api/documents/",
         "lobs": "/api/lobs/",
         "roles": "/api/roles/",
+        "progress": "/api/progress/",
         "integrations": "/api/integrations/",
         "exchanges": "/api/exchanges/",
         "apikeys": "/api/apikeys/",
+        "groups": "/api/groups/",
+        "credits": "/api/credits/",
+        "taxonomies": "/api/taxonomies/",
         "datasets_by_name": "/api/datasets/by_name/{name}/"
     },
     "views": {
-        "search": "/api/search/",
         "feature_flag": "/api/feature_flag/",
-        "progress": "/api/progress/",
         "account": "/api/account/",
-        "user": "/api/users/27a158/"
+        "user": "/api/users/27a158/",
+        "search": "/api/search/",
+        "progress": "/api/progress/"
     },
     "profile_settings": "/api/profile_settings/",
     "urls": {

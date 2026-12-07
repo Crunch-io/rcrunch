@@ -6,7 +6,7 @@
 \alias{makeMR}
 \title{Make a Categorical Array or Multiple Response variable}
 \usage{
-deriveArray(subvariables, name, selections, numeric = NULL, ...)
+deriveArray(subvariables, name, selections, ...)
 
 makeArray(subvariables, name, ...)
 
@@ -25,12 +25,6 @@ in the combined array, which may not be the same as in the original
 variables - also note that a category's ID is not the same thing
 as its \code{numeric_value}). Required for \code{makeMR}; optional for
 \code{deriveArray}; ignored in \code{makeArray}.}
-
-\item{numeric}{Logical indicating whether the array should be a numeric
-array or categorical array. \code{NULL} the default will guess numeric if
-all variables are known to be numeric and categorical if all are
-categorical. If any subvariables are created from expressions, then
-their type cannot be guessed and so \code{numeric} must be specified.}
 
 \item{...}{Optional additional attributes to set on the new variable.}
 }

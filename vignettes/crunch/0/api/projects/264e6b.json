@@ -12,7 +12,8 @@
     "views": {
         "templates": "/api/projects/264e6b/templates/",
         "logo": "/api/projects/264e6b/logo/",
-        "execute": "/api/projects/264e6b/execute/"
+        "execute": "/api/projects/264e6b/execute/",
+        "summary": "/api/projects/264e6b/summary/"
     },
     "body": {
         "name": "examples",
@@ -29,8 +30,8 @@
             "-",
             "-"
         ],
-        "modification_time": "2024-11-21T19:04:24.194000",
-        "access_time": "2024-11-21T19:04:27.085000",
+        "modification_time": "2026-12-02T21:17:29.648000",
+        "access_time": "2026-12-02T21:45:02.499000",
         "suspended": false,
         "homepage": null,
         "path": "examples",
@@ -48,6 +49,7 @@
         },
         "profiles_branding": false,
         "recurring_datasets": false,
+        "recurring_retention_days": null,
         "templates": {
             "powerpoint": "https://s.crunch.io/act_templates/account-crunch-dxtwsa-powerpoint.pptx"
         },
@@ -64,33 +66,23 @@
             },
             "report_issue_url": "https://yougov.com",
             "email_sender_name": "",
-            "profiles_mode": false
+            "profiles_mode": false,
+            "disable_ai_agent": false
         },
         "settings": {
 
         },
+        "feature_flags": {
+
+        },
         "inherited_settings": {
-            "disallow_dataset_shares": false,
-            "stop_dataset_shares": true
+            "restrict_sharing_artifacts": false
         }
     },
     "index": {
-        "/api/projects/ad45c0/": {
-            "name": "rcrunch vignette data",
-            "id": "ad45c0",
-            "account": "/api/accounts/00001/",
-            "description": "",
-            "permissions": {
-                "view": true,
-                "edit": true
-            },
-            "type": "project",
-            "modification_time": null,
-            "access_time": null,
-            "suspended": false
-        }
+
     },
     "graph": [
-        "/api/projects/ad45c0/"
+
     ]
 }
