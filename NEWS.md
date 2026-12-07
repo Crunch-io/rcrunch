@@ -1,4 +1,7 @@
 # crunch (development version)
+* Allow for upcoming backend changes to weight variable catalog.
+
+* Fix for upcoming r-devel changes for creating factors.
 
 # crunch 1.31.3
 * Fix arguments in `structure()` for R-devel deprecations (#688)
