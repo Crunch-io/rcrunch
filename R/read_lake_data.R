@@ -35,7 +35,7 @@ cr_read_data <- function(
     variable_format <- rlang::arg_match(variable_format)
     array_strategy <- rlang::arg_match(array_strategy)
     if (crunch::is.dataset(x)) x <- download_lake_data_to_temp(x)
-    combined_metadata <- cr_read_meta(x)
+    combined_metadata <- cr_read_meta(x, ...)
 
     combined_metadata <- purrr::map_dfr(
         seq_len(nrow(combined_metadata)),
@@ -82,7 +82,7 @@ cr_read_data <- function(
             dplyr::select(var_name = "unexpanded_name", "axis" = "axis_values", ".name" = "name", ".value")
     }
 
-    data <- cr_read_data_long(x) # --- Lazily loaded data
+    data <- cr_read_data_long(x, ...) # --- Lazily loaded data
     # --- If we have a column selection, we can subset the lazily loaded data
     # --- to only the columns of interest using arrow
     if (has_col_selection) {
