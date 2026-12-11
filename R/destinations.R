@@ -52,7 +52,9 @@ cr_arrow_fs <- function(destination, ...) {
     if (destination@body$data$type != "s3folder") cli::cli_abort("Only destinations of type s3folder are supported")
 
     fs <- arrow::s3_bucket(destination@body$data$bucket, ...)
-    fs$cd(destination@body$data$base)
+    if (!is.null(destination@body$data$base)) fs <- fs$cd(destination@body$data$base)
+
+    return(fs)
 }
 
 # TODO: Formalize destination object

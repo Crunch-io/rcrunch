@@ -56,7 +56,7 @@ cr_clip_to_env <- function() {
     env_vars <- clipr::read_clip()
     env_vars <- strsplit(env_vars, "\n")
     env_vars <- gsub("^((export )|(SET )|(\\$Env:))", "", env_vars)
-    env_vars <- regmatches(env_vars, regexec("^(.+?)=\"?(.+?)\"?$", env_vars))
+    env_vars <- regmatches(env_vars, regexec("^([^=]+?)=\"?(.+?)\"?$", env_vars))
 
     if (!all(lengths(env_vars) == 3)) cli::cli_abort("Invalid environment variables format found in clipboard")
     args <- setNames(
