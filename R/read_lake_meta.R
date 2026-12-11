@@ -17,7 +17,7 @@ cr_read_meta <- function(x, ...) {
     } else {
         md <- cr_read_metadata_raw(x, ...)
         schema <- cr_read_schema(x, ...)
-        folders <- cr_read_folders(x)
+        folders <- cr_read_folders(x, ...)
     }
 
     # Build Doug's combined schema+metadata
