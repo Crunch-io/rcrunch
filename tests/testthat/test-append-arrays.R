@@ -11,6 +11,8 @@ with_test_authentication({
         names(subvariables(part2$MR)) <- c("Loneliest", "Two", "Three")
         aliases(subvariables(part2$MR))[3] <- "alt"
         ## Aliases are c("mr_1", "mr_2", "alt")
+        ## Fixture datasets have no batch for the initial import; newDataset() ones do
+        n_batches_before <- length(batches(part1))
 
         test_that("compareDatasets sees the mismatch", {
             expect_prints(
@@ -29,7 +31,7 @@ with_test_authentication({
 
         test_that("We can append despite the duplicate name", {
             expect_true(is.dataset(out))
-            expect_length(batches(out), 2)
+            expect_length(batches(out), n_batches_before + 1)
             expect_identical(dim(out), c(nrow(mrdf) * 2L, 2L))
             expect_true(is.Multiple(out$MR))
             skip("We get 2 'Threes'")

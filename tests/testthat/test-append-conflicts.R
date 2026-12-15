@@ -7,30 +7,22 @@ with_test_authentication({
         part2 <- useFixtureDataset("append_conflicts_array_numeric_part2", newDataset(mrdf[c("mr_3", "v4")]))
         alias(part2$mr_3) <- "CA"
         name(part2$CA) <- "Bad var"
+        ## Fixture datasets have no batch for the initial import; newDataset() ones do
+        n_batches_before <- length(batches(part1))
+        n_imported_before <- length(imported(batches(part1)))
         test_that("setup for append array type mismatch", {
-            expect_length(batches(part1), 1)
+            expect_length(pending(batches(part1)), 0)
             expect_true("CA" %in% names(part1))
             expect_true("CA" %in% names(part2))
             expect_true(is.CA(part1$CA))
             expect_true(is.Numeric(part2$CA))
-            expect_prints(
-                batches(part1),
-                get_output(data.frame(
-                    status = c("imported")
-                ))
-            )
         })
         test_that("compareDatasets catches that", {
             comp <- compareDatasets(part1, part2)
             expect_prints(summary(comp), "Type mismatch: 1")
         })
         test_that("If the append fails and reports conflict, and the batch is backed out", {
-            expect_prints(
-                batches(part1),
-                get_output(data.frame(
-                    status = c("imported")
-                ))
-            )
+            expect_length(pending(batches(part1)), 0)
 
             expect_message(
                 expect_error(
@@ -40,7 +32,10 @@ with_test_authentication({
                 NA
             ) ## No Result URL printed because autorollback=TRUE
 
-            expect_setequal(as.data.frame(batches(part1))$status, c("imported", "error"))
+            ## One new batch, in error; no new imported batch
+            expect_length(batches(part1), n_batches_before + 1)
+            expect_length(imported(batches(part1)), n_imported_before)
+            expect_identical(as.data.frame(pending(batches(part1)))$status, "error")
         })
     })
 

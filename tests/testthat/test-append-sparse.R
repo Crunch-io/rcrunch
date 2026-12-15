@@ -12,6 +12,8 @@ with_test_authentication({
     )
     part1 <- useFixtureDataset("append_sparse_part1", newDataset(df1))
     part2 <- mrdf.setup(useFixtureDataset("append_sparse_part2", newDataset(df2)))
+    ## Fixture datasets have no batch for the initial import; newDataset() ones do
+    n_batches_before <- length(batches(part1))
     test_that("compareDatasets identifies the category id mismatch", {
         expect_prints(
             summary(compareDatasets(part1, part2)),
@@ -28,7 +30,7 @@ with_test_authentication({
     })
     out <- suppressMessages(try(appendDataset(part1, part2)))
     test_that("the sparse arrays append", {
-        expect_length(batches(out), 2)
+        expect_length(batches(out), n_batches_before + 1)
         expect_identical(nrow(out), 2000L)
         expect_identical(
             as.vector(out$CA$mr_2),
