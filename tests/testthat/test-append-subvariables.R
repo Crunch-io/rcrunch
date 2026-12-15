@@ -93,9 +93,13 @@ with_test_authentication({
     # })
 
     whereas("When appending arrays with different subsets of subvariables", {
-        part1 <- mrdf.setup(newDataset(mrdf[-3]), selections = "1.0")
+        ds1 <- useFixtureDataset("append_subvariables_diff_part1", newDataset(mrdf[-3]))
+        part1 <- mrdf.setup(ds1, selections = "1.0")
         part1 <- saveVersion(part1, "Before appending")
-        part2 <- mrdf.setup(newDataset(mrdf[-1]), selections = "1.0")
+        ## Fixture datasets have no batch for the initial import; newDataset() ones do
+        n_batches_before <- length(batches(part1))
+        ds2 <- useFixtureDataset("append_subvariables_diff_part2", newDataset(mrdf[-1]))
+        part2 <- mrdf.setup(ds2, selections = "1.0")
         test_that("set up MR for appending", {
             expect_true(is.Multiple(part1$MR))
             expect_identical(
@@ -125,7 +129,7 @@ with_test_authentication({
         out <- suppressMessages(try(appendDataset(part1, part2)))
         test_that("the arrays with different subvariables can append", {
             expect_true(is.dataset(out))
-            expect_length(batches(out), 2)
+            expect_length(batches(out), n_batches_before + 1)
             expect_identical(dim(out), c(nrow(mrdf) * 2L, 2L))
             expect_true(is.variable(out$MR))
             expect_true(is.Multiple(out$MR))
@@ -156,7 +160,7 @@ with_test_authentication({
                     dimnames = list(MR = c("mr_1", "mr_2"))
                 )
             )
-            expect_length(batches(out), 2)
+            expect_length(batches(out), n_batches_before + 1)
         })
     })
 })

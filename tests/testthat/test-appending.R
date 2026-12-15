@@ -44,14 +44,16 @@ with_mock_crunch({
 
 
 with_test_authentication({
-    part1 <- newDataset(df)
-    part2 <- newDataset(df)
+    part1 <- useFixtureDataset("appending_part1", newDataset(df))
+    part2 <- useFixtureDataset("appending_part2", newDataset(df))
     cats <- categories(part1$v4)
 
     ## Set a primary key to test that it gets unset
     pk(part2) <- part2$v3
     v3.1 <- as.vector(part1$v3)
     v3.2 <- as.vector(part2$v3)
+    ## Fixture datasets have no batch for the initial import; newDataset() ones do
+    n_batches_before <- length(batches(part1))
     test_that("Setup for appending (mostly) identical datasets", {
         expect_true(is.numeric(v3.1))
         expect_true(is.numeric(v3.2))
@@ -59,15 +61,15 @@ with_test_authentication({
         expect_equivalent(v3.2, df$v3)
         expect_identical(dim(part1), dim(part2))
         expect_identical(dim(part1), dim(df))
-        expect_length(batches(part1), 1)
-        expect_length(batches(part2), 1)
+        expect_length(pending(batches(part1)), 0)
+        expect_length(pending(batches(part2)), 0)
         expect_equal(pk(part2), part2$v3)
     })
     out <- appendDataset(part1, part2)
     test_that("append handles two identical Datasets", {
         expect_true(is.dataset(out))
         expect_identical(self(out), self(part1))
-        expect_length(batches(out), 2)
+        expect_length(batches(out), n_batches_before + 1)
         expect_identical(dim(out), c(nrow(df) * 2L, ncol(df)))
         expect_identical(getNrow(out), nrow(df) * 2L)
         expect_identical(nrow(out), length(as.vector(out$v3)))
